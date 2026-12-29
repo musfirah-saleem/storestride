@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: '%s | StoreStride — Amazon PPC Agency UK',
   },
   description:
-    'StoreStride is an Amazon listing and PPC agency for private-label brands: Amazon PPC, Sponsored Brands and video, DSP, listing optimisation, A+ Content and storefront design. 5.0 from 201 Fiverr reviews. Free 30-minute audit.',
+    'StoreStride is a UK-based, senior-led Amazon PPC agency. Full-funnel Amazon advertising — Sponsored Products, DSP, Brand Video, listing optimisation and full account management. $10M+ ad spend managed, 50+ brands scaled.',
   keywords: [
     'Amazon PPC agency UK', 'Amazon advertising agency', 'Amazon PPC management',
     'Sponsored Products', 'Amazon DSP', 'Amazon listing optimisation',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website', locale: 'en_GB', url: SITE_URL, siteName: SITE_NAME,
     title: 'StoreStride | Amazon PPC Agency UK | Full-Funnel Amazon Advertising',
-    description: 'Amazon listing and PPC for private-label brands. $754,064 Papa Tools sales in four months, 5.0 from 201 Fiverr reviews. Free 30-minute audit.',
+    description: 'Data-driven Amazon PPC that scales brands. $10M+ ad spend managed, 50+ brands, 5.0★ client rated. Free account audit.',
     images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'StoreStride — Amazon PPC Agency UK' }],
   },
   twitter: {
@@ -77,21 +77,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="container footer-grid">
             <div>
               <h3>StoreStride</h3>
-              <p>Amazon listing and PPC agency for private-label brands. Free 30-minute audit — bring your ASIN. Also UK and Europe.</p>
+              <p>Full-funnel Amazon advertising agency helping brands scale revenue with data-driven PPC strategies and transparent, no-fluff reporting.</p>
               <p>★★★★★ 5.0 from 201 reviews on Fiverr</p>
-              <p><a className="btn" href="/contact"><Icon name="phone" size={17} /> Get My Free Audit</a></p>
+              <p><a className="btn" href="/contact"><Icon name="phone" size={17} /> Book a Call</a></p>
             </div>
             <div>
               <h4>Services</h4>
-              <p><a href="/services/amazon-ppc-management">Amazon PPC</a><br /><a href="/services/sponsored-brand-video">Sponsored Brands &amp; Video</a><br /><a href="/services/amazon-dsp">Amazon DSP</a><br /><a href="/services/listing-optimization">Listing Optimization</a><br /><a href="/services/a-plus-content">A+ Content</a><br /><a href="/services/storefront-design">Storefront Design</a><br /><a href="/services">All Services</a></p>
+              <p><a href="/services/amazon-ppc-management">PPC Management</a><br /><a href="/services/listing-optimization">Listing Optimization</a><br /><a href="/services/storefront-design">Storefront Design</a><br /><a href="/services/amazon-dsp">DSP Management</a><br /><a href="/services/ad-account-audit">PPC Audit Service</a><br /><a href="/services/google-ads-for-amazon">Google Ads</a><br /><a href="/services/full-account-management">Full Account Management</a><br /><a href="/services/sponsored-brand-video">Brand Video</a></p>
             </div>
             <div>
-              <h4>Results</h4>
-              <p><a href="/case-studies">Case Studies</a><br /><a href="/#portfolio">Portfolio</a><br /><a href="/#reviews">Reviews</a><br /><a href="/contact">Free Audit</a></p>
-              <h4>Company</h4>
-              <p><a href="/team">About</a><br /><a href="/#process">Process</a><br /><a href="/pricing">Pricing</a><br /><a href="/contact">Contact</a></p>
+              <h4>More Info</h4>
+              <p><a href="/team">About Us / Team</a><br /><a href="/podcast">Podcast</a><br /><a href="/contact">Contact</a><br /><a href="/case-studies">Case Studies</a></p>
               <h4>Resources</h4>
-              <p><a href="/blog">All Guides</a><br /><a href="/#tools">ACoS Calculator</a><br /><a href="/checklist">PPC Audit Guide (PDF)</a></p>
+              <p><a href="/blog">Blog</a><br /><a href="/checklist">Ultimate PPC Checklist</a><br /><a href="/#tools">Free Calculators</a></p>
             </div>
             <div>
               <h4>Get In Touch</h4>
@@ -99,7 +97,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <p>Subscribe to our newsletter — <a href="/contact">get the free PPC audit guide</a>.</p>
             </div>
           </div>
-          <div className="container"><p style={{ marginTop: 28, fontSize: '.85rem' }}>© 2026 StoreStride Limited · Company no. 16766172, registered in England &amp; Wales · Registered office: 13 Holdich Street, Peterborough, PE3 6DH · <a href="/contact">Privacy Policy</a> · <a href="/contact">Terms &amp; Conditions</a><br />StoreStride is an independent service provider and is not affiliated with or endorsed by Amazon. Amazon and all related marks are trademarks of Amazon.com, Inc. or its affiliates.</p></div>
+          <div className="container"><p style={{ marginTop: 28, fontSize: '.85rem' }}>© 2026 StoreStride Limited · Company no. 16766172, registered in England &amp; Wales · <a href="/contact">Privacy Policy</a> · <a href="/contact">Terms &amp; Conditions</a><br />StoreStride is an independent service provider and is not affiliated with or endorsed by Amazon.</p></div>
         </footer>
       </body>
     </html>
