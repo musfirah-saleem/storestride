@@ -28,11 +28,12 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
     'amazon-ppc-management': { src: '/images/analytics.jpg', alt: 'Advertising performance charts on a laptop' },
     'amazon-dsp': { src: '/images/warehouse.jpg', alt: 'Amazon warehouse shelves packed with products' },
     'google-ads-for-amazon': { src: '/images/checkout.jpg', alt: 'Customers checking out online' },
-    'listing-optimization': { src: '/images/supplements.jpg', alt: 'Supplement products, optimised listings' },
+    'listing-optimization': { src: '/images/meeting.jpg', alt: 'StoreStride specialists optimising a product listing' },
     'storefront-design': { src: '/images/home.jpg', alt: 'A beautifully styled home storefront look' },
     'full-account-management': { src: '/images/meeting.jpg', alt: 'StoreStride specialists planning a client account' },
     'ad-account-audit': { src: '/images/analytics.jpg', alt: 'Deep dive into ad account data' },
     'sponsored-brand-video': { src: '/images/hero-team.jpg', alt: 'The StoreStride team at work' },
+    'a-plus-content': { src: '/images/analytics.jpg', alt: 'A+ Content design and product-page performance' },
   };
   const img = serviceImg[s.slug] ?? { src: '/images/hero-team.jpg', alt: 'The StoreStride team at work' };
   return (
