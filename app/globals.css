@@ -164,3 +164,105 @@ label{font-weight:700;display:block;margin-top:6px}
   .hero{padding:60px 0 48px}
   .hero-visual{min-height:320px}
 }
+
+/* ===== Polish pass (29 Dec 2026): glass/mirror effects, animations, breakage fixes.
+   Colours unchanged — same navy + orange. ===== */
+/* Fluid, but capped so ultra-wide screens don't stretch content into a mess */
+.container{max-width:1440px}
+::selection{background:var(--orange);color:#fff}
+
+/* Glass navbar — mirror blur that stays readable over content */
+header.site{background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);box-shadow:0 6px 24px rgba(2,42,59,.08)}
+
+/* Hero: soft drifting glows in the same navy/orange */
+.hero-light{position:relative;overflow:hidden;background:radial-gradient(640px 380px at 88% 6%,rgba(243,149,45,.16),transparent 62%),radial-gradient(560px 360px at 4% 92%,rgba(0,77,109,.10),transparent 62%),#FFFDF8}
+.hero-light::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-160px;top:-220px;background:radial-gradient(circle,rgba(243,149,45,.20),transparent 65%);animation:drift 11s ease-in-out infinite alternate;pointer-events:none}
+.hero-light::after{content:"";position:absolute;width:440px;height:440px;border-radius:50%;left:-180px;bottom:-240px;background:radial-gradient(circle,rgba(0,77,109,.14),transparent 65%);animation:drift 13s ease-in-out infinite alternate-reverse;pointer-events:none}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-46px,34px) scale(1.12)}}
+.hero-light .container{position:relative;z-index:1}
+
+/* Animated gradient headline word */
+.grad-text{background-size:220% auto;animation:gradShift 5s linear infinite}
+@keyframes gradShift{to{background-position:220% center}}
+
+/* Glass floating cards — mirror effect, kept inside the hero so nothing clips */
+.float-card{background:rgba(255,255,255,.84);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.75);box-shadow:0 18px 44px rgba(2,42,59,.20),inset 0 1px 0 rgba(255,255,255,.9)}
+.fc-1{top:14px;left:14px}
+.fc-2{bottom:78px;right:14px}
+.fc-3{bottom:14px;left:22px}
+.hero-photo{box-shadow:var(--shadow-lg)}
+.hero-photo img{transition:transform 6s ease}
+.hero-visual:hover .hero-photo img{transform:scale(1.05)}
+
+/* Cards: equal height, mirror shine sweep on hover, image zoom, icon lift */
+.card{position:relative;overflow:hidden;height:100%;display:flex;flex-direction:column}
+.card::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);transition:left .65s ease;pointer-events:none}
+.card:hover::after{left:130%}
+.card-dark::after{background:linear-gradient(105deg,transparent,rgba(255,255,255,.16),transparent)}
+.card .icon{transition:transform .3s ease,color .3s ease;margin-bottom:10px}
+.card:hover .icon{transform:translateY(-3px) scale(1.1);color:var(--orange-dark)}
+.img-card{transition:transform .5s ease}
+.card:hover .img-card{transform:scale(1.035)}
+.step{height:100%}
+
+/* Buttons: mirror shine sweep */
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);transition:left .55s ease;pointer-events:none}
+.btn:hover::after{left:135%}
+
+/* Dropdowns: glass + smooth open instead of a hard pop */
+.dropdown{display:block;opacity:0;visibility:hidden;transform:translateX(-50%) translateY(8px);transition:opacity .22s ease,transform .22s ease,visibility .22s;background:rgba(255,255,255,.92);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);max-width:92vw}
+.nav-item:hover .dropdown,.nav-item:focus-within .dropdown{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.nav-open .dropdown{opacity:1;visibility:visible;transform:none}
+
+/* Marquee: fade edges, pause on hover */
+.marquee{mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.marquee:hover .marquee-track{animation-play-state:paused}
+
+/* Dark bands: slow sheen */
+.section-navy,.band-teal{background-size:180% 180%;animation:bandShift 14s ease-in-out infinite alternate}
+@keyframes bandShift{from{background-position:0% 40%}to{background-position:100% 60%}}
+
+/* Carousel: card slides in on tab change */
+.carousel-card{animation:cardIn .45s ease both}
+@keyframes cardIn{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:translateX(0)}}
+.carousel-tabs button{transition:all .2s ease}
+.carousel-tabs button:hover{border-color:var(--orange);color:var(--orange-dark)}
+.carousel-tabs button.active:hover{color:#fff}
+.carousel-arrow{transition:all .2s ease}
+.carousel-arrow:hover{background:var(--orange);border-color:var(--orange);color:#fff;transform:scale(1.08)}
+
+/* FAQ: smooth open */
+.faq details{transition:border-color .25s,box-shadow .25s}
+.faq details[open]{border-color:var(--orange);box-shadow:var(--shadow)}
+.faq summary{list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;font-size:1.3rem;line-height:1;color:var(--orange-dark);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+
+/* Comparison table never breaks the page on small screens */
+.compare{min-width:640px}
+
+/* Scroll reveal — only where the browser supports it; content is never hidden otherwise */
+@supports (animation-timeline:view()){
+  .reveal{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% entry 38%}
+}
+
+/* Mobile fixes: nothing clipped, nothing overflowing */
+@media(max-width:860px){
+  .hero-light{padding:52px 0 44px}
+  .hero-visual{min-height:340px;margin-top:8px}
+  .float-card{font-size:.78rem;padding:9px 12px}
+  .fc-1{top:10px;left:10px}
+  .fc-2{bottom:86px;right:10px}
+  .fc-3{bottom:10px;left:14px}
+  .hero-photo .big{font-size:1.7rem}
+  .btn{padding:14px 22px}
+  .grid{gap:16px}
+  .card{padding:22px}
+  .img-card{height:190px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}

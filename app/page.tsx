@@ -96,7 +96,7 @@ export default function Home() {
       </div>
 
       {/* Profit simulator — interactive: move the sliders, see your wasted spend */}
-      <section className="section section-soft" aria-labelledby="simulator">
+      <section className="section section-soft reveal" aria-labelledby="simulator">
         <div className="container">
           <span className="eyebrow">Try It Yourself — 30 Seconds</span>
           <h2 id="simulator">See what better ACOS is worth to you</h2>
@@ -106,7 +106,7 @@ export default function Home() {
       </section>
 
       {/* Meet our clients — case carousel */}
-      <section className="section" aria-labelledby="clients">
+      <section className="section reveal" aria-labelledby="clients">
         <div className="container">
           <span className="eyebrow">Meet Our Clients</span>
           <h2 id="clients">Explore our client case studies to discover how we&apos;ve helped our partners succeed</h2>
@@ -116,7 +116,7 @@ export default function Home() {
       </section>
 
       {/* Why partner */}
-      <section className="section section-soft" aria-labelledby="partner">
+      <section className="section section-soft reveal" aria-labelledby="partner">
         <div className="container hero-grid">
           <div>
             <span className="eyebrow">Why Partner With StoreStride?</span>
@@ -134,7 +134,7 @@ export default function Home() {
       </section>
 
       {/* Who we work with — niches with real results, like the top agency sites */}
-      <section className="section" aria-labelledby="niches">
+      <section className="section reveal" aria-labelledby="niches">
         <div className="container">
           <span className="eyebrow">Who We Work With</span>
           <h2 id="niches">Brands like yours — and the numbers to prove it</h2>
@@ -151,7 +151,7 @@ export default function Home() {
       </section>
 
       {/* Three ways to work with us — the engagement models top agencies show */}
-      <section className="section section-soft" aria-labelledby="ways">
+      <section className="section section-soft reveal" aria-labelledby="ways">
         <div className="container">
           <span className="eyebrow">Three Ways To Work With Us</span>
           <h2 id="ways">Pick the level of help you actually need</h2>
@@ -165,7 +165,7 @@ export default function Home() {
       </section>
 
       {/* The secret to our success — 5 cards */}
-      <section className="section" aria-labelledby="secret">
+      <section className="section reveal" aria-labelledby="secret">
         <div className="container">
           <span className="eyebrow">The Secret To Our Success</span>
           <h2 id="secret">Five things that make StoreStride different</h2>
@@ -187,7 +187,7 @@ export default function Home() {
       </section>
 
       {/* Services cards */}
-      <section className="section section-soft" aria-labelledby="services">
+      <section className="section section-soft reveal" aria-labelledby="services">
         <div className="container">
           <span className="eyebrow">Our Services</span>
           <h2 id="services">Explore the ways our experts can contribute to your growth</h2>
@@ -206,7 +206,7 @@ export default function Home() {
       </section>
 
       {/* Get started survey */}
-      <section className="section" aria-labelledby="survey">
+      <section className="section reveal" aria-labelledby="survey">
         <div className="container" style={{ maxWidth: 760 }}>
           <span className="eyebrow">Get Started Survey</span>
           <h2 id="survey">Tell us where you&apos;re stuck — get a plan in 24 hours</h2>
@@ -217,7 +217,7 @@ export default function Home() {
       </section>
 
       {/* How does it work — 3 steps */}
-      <section className="section section-soft" aria-labelledby="process">
+      <section className="section section-soft reveal" aria-labelledby="process">
         <div className="container">
           <span className="eyebrow">How Does It Work? Simple!</span>
           <h2 id="process">From first call to first results — in 3 steps</h2>
@@ -231,7 +231,7 @@ export default function Home() {
       </section>
 
       {/* Stats band */}
-      <section className="section section-navy" aria-labelledby="stats">
+      <section className="section section-navy reveal" aria-labelledby="stats">
         <div className="container" style={{ textAlign: 'center' }}>
           <h2 id="stats"><Counter to={50} suffix="+" /> brands thrive with us</h2>
           <p className="lead" style={{ margin: '0 auto' }}>As we uncover the effortless path to success — $10M+ in managed ad spend, 5.0★ client rated.</p>
@@ -240,7 +240,7 @@ export default function Home() {
       </section>
 
       {/* Lead magnet */}
-      <section className="section band-peach" aria-labelledby="report">
+      <section className="section band-peach reveal" aria-labelledby="report">
         <div className="container hero-grid">
           <div>
             <span className="eyebrow">Free Download</span>
@@ -256,7 +256,7 @@ export default function Home() {
       </section>
 
       {/* In the wild — blog cards */}
-      <section className="section" aria-labelledby="wild">
+      <section className="section reveal" aria-labelledby="wild">
         <div className="container">
           <span className="eyebrow">StoreStride&apos;s In The Wild</span>
           <h2 id="wild">From the blog and the podcast</h2>
@@ -270,7 +270,7 @@ export default function Home() {
       </section>
 
       {/* Podcast band */}
-      <section className="section band-teal" aria-labelledby="podcast">
+      <section className="section band-teal reveal" aria-labelledby="podcast">
         <div className="container">
           <span className="eyebrow eyebrow-light">Podcast</span>
           <h2 id="podcast">The StoreStride Podcast — Beyond PPC</h2>
@@ -280,7 +280,7 @@ export default function Home() {
       </section>
 
       {/* Reviews */}
-      <section className="section section-soft" aria-labelledby="reviews">
+      <section className="section section-soft reveal" aria-labelledby="reviews">
         <div className="container">
           <span className="eyebrow">Client Reviews</span>
           <h2 id="reviews">What our clients say</h2>
@@ -298,7 +298,7 @@ export default function Home() {
       </section>
 
       {/* Compare table */}
-      <section className="section" aria-labelledby="compare">
+      <section className="section reveal" aria-labelledby="compare">
         <div className="container">
           <span className="eyebrow">How StoreStride Compares</span>
           <h2 id="compare">What changes when you hire StoreStride instead of a typical Amazon agency</h2>
@@ -320,7 +320,7 @@ export default function Home() {
       </section>
 
       {/* Free tools */}
-      <section className="section section-soft" id="tools" aria-labelledby="tools">
+      <section className="section section-soft reveal" id="tools" aria-labelledby="tools">
         <div className="container">
           <span className="eyebrow">Free Tools</span>
           <h2 id="tools">Free Amazon PPC Calculators</h2>
@@ -330,7 +330,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section className="section faq" aria-labelledby="faq">
+      <section className="section faq reveal" aria-labelledby="faq">
         <div className="container">
           <span className="eyebrow">Questions About StoreStride</span>
           <h2 id="faq">Frequently Asked Questions</h2>
@@ -345,7 +345,7 @@ export default function Home() {
       </section>
 
       {/* Final CTA + audit form */}
-      <section className="section" aria-labelledby="audit">
+      <section className="section reveal" aria-labelledby="audit">
         <div className="container" style={{ maxWidth: 760 }}>
           <span className="eyebrow">See What Your Brand Could Add</span>
           <h2 id="audit">Find out exactly what it takes to scale your brand</h2>
