@@ -20,7 +20,7 @@ export default function CaseCarousel() {
           <button key={x.brand} className={idx === i ? 'active' : ''} onClick={() => setI(idx)}>{x.brand}</button>
         ))}
       </div>
-      <div className="card" style={{ padding: 32 }}>
+      <div className="card carousel-card" key={c.brand} style={{ padding: 32 }}>
         <img className="img-card" src={c.img} alt={c.alt} />
         <span className="tag">{c.brand}</span>
         <p className="case-metric" style={{ fontSize: '2.6rem' }}>{c.metric}</p>
