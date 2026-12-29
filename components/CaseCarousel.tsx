@@ -3,11 +3,11 @@ import { useState } from 'react';
 
 // Pathfinder-style case carousel — tabs + prev/next, stat blocks per case.
 const cases = [
-  { brand: 'Supplement Brand', metric: '$1.5M', label: 'Sales in 12 months · 40% net margin', story: 'No social media. No external traffic. Just Amazon — proper keyword research, clean structure, tight bids, optimised every week.', img: '/images/supplements.jpg', alt: 'Supplement capsules and vitamins' },
-  { brand: 'Blanket / Home', metric: '+71%', label: 'Revenue in 2 months · 200% ROAS', story: 'The owner was about to pull the plug on ads. We rebuilt the keyword structure and cut what wasn’t pulling its weight.', img: '/images/home.jpg', alt: 'Cozy home interior with a blanket on the sofa' },
-  { brand: 'Pet Supplies', metric: '$1.2M', label: 'Annual revenue · 6× from $200K', story: 'Stuck at $200K for two years. DSP + Sponsored Display retargeting + Sponsored Products on core terms.', img: '/images/dogs.jpg', alt: 'Happy dogs running outdoors' },
-  { brand: 'Baby Products', metric: '4%', label: 'TACOS — was 25% · 84% cut', story: 'Aggressive negative keyword pruning. Same sales, far less wasted spend.', img: '/images/baby.jpg', alt: 'Baby products for new parents' },
-  { brand: 'Beauty Brand', metric: '3×', label: 'ROAS · Page 1 in 6 months', story: 'Brand new, zero reviews. Exact-match rank building, then pushed the converting keywords hard.', img: '/images/checkout.jpg', alt: 'Customers shopping for beauty products online' },
+  { brand: 'Papa Tools', metric: '$754,064', label: 'Sales in four months · 21,325 units', story: 'A new Amazon US listing with no sales the year before. Clean structure, tight bids, weekly search-term work — $42,690 in ad sales in April 2024 alone at 22.26% ACoS.', img: '/images/warehouse.jpg', alt: 'Amazon warehouse shelves packed with products ready to ship' },
+  { brand: 'Seven-Month Account', metric: '$629,353', label: 'Ad sales · $0.87 average click', story: 'From a ~$75,000/month baseline to $629,353 in ad sales over seven months. Spend $179,660, ACoS 28.55% — reported on one page every month.', img: '/images/analytics.jpg', alt: 'Advertising performance charts on a laptop' },
+  { brand: 'Five-Month Account', metric: '$411,166', label: 'Ad sales · 26.66% ACoS · 3,370 orders', story: 'May to September 2026: $411,166 in ad sales on $109,612 spend. Keyword isolation pushed organic rank while budget shifted to what converts.', img: '/images/checkout.jpg', alt: 'Customers checking out online' },
+  { brand: '12-Week Account', metric: '23,875', label: 'Orders from ads · $463,056 ad sales', story: 'August to October 2026: 23,875 orders from ads on $176,668 spend at 38.15% ACoS, from a ~$5,000/day baseline.', img: '/images/meeting.jpg', alt: 'StoreStride specialists reviewing a client account together' },
+  { brand: 'New Listing Launch', metric: '209 orders', label: 'First weeks live · 31.17% ACoS', story: 'A brand-new listing: launch campaigns, main-image testing and search-term cleanup from day one — 209 orders in the first five weeks.', img: '/images/hero-team.jpg', alt: 'The StoreStride team working on a product launch' },
 ];
 
 export default function CaseCarousel() {
