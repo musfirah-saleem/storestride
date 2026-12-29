@@ -266,3 +266,13 @@ header.site{background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
 }
+
+/* Header fix (29 Dec 2026): dropdown chevron sits centred with the label,
+   not hanging below it; rotates open on hover */
+.nav-label{display:inline-flex;align-items:center;gap:5px;line-height:1}
+.nav-label .chev{flex:none;transition:transform .25s ease}
+.nav-item:hover .chev,.nav-item:focus-within .chev{transform:rotate(180deg)}
+.nav-links a{display:inline-flex;align-items:center;line-height:1}
+.dropdown a{display:flex;align-items:center;gap:10px;line-height:1.3}
+.dropdown a svg{flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1}
