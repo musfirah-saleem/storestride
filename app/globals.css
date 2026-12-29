@@ -188,7 +188,7 @@ header.site{background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate
 /* Glass floating cards — mirror effect, kept inside the hero so nothing clips */
 .float-card{background:rgba(255,255,255,.84);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.75);box-shadow:0 18px 44px rgba(2,42,59,.20),inset 0 1px 0 rgba(255,255,255,.9)}
 .fc-1{top:14px;left:14px}
-.fc-2{bottom:78px;right:14px}
+.fc-2{top:84px;right:14px;bottom:auto}
 .fc-3{bottom:14px;left:22px}
 .hero-photo{box-shadow:var(--shadow-lg)}
 .hero-photo img{transition:transform 6s ease}
@@ -254,7 +254,7 @@ header.site{background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate
   .hero-visual{min-height:340px;margin-top:8px}
   .float-card{font-size:.78rem;padding:9px 12px}
   .fc-1{top:10px;left:10px}
-  .fc-2{bottom:86px;right:10px}
+  .fc-2{top:74px;right:10px;bottom:auto}
   .fc-3{bottom:10px;left:14px}
   .hero-photo .big{font-size:1.7rem}
   .btn{padding:14px 22px}
