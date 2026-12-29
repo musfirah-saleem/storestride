@@ -22,6 +22,14 @@ const resources = [
   { icon: 'calc', href: '/#tools', label: 'Free Calculators' },
 ];
 
+function Chevron() {
+  return (
+    <svg className="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  );
+}
+
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   return (
@@ -32,7 +40,7 @@ export default function Navbar() {
         <nav className={`nav-links ${open ? 'nav-open' : ''}`} aria-label="Main navigation">
           <a href="/" className="nav-active">Home</a>
           <div className="nav-item">
-            <span className="nav-label">Services ⌄</span>
+            <span className="nav-label">Services <Chevron /></span>
             <div className="dropdown">
               {services.map((s) => (
                 <a key={s.href} href={s.href}><Icon name={s.icon} size={18} /> {s.label}</a>
@@ -40,7 +48,7 @@ export default function Navbar() {
             </div>
           </div>
           <div className="nav-item">
-            <span className="nav-label">Resources ⌄</span>
+            <span className="nav-label">Resources <Chevron /></span>
             <div className="dropdown">
               {resources.map((s) => (
                 <a key={s.href} href={s.href}><Icon name={s.icon} size={18} /> {s.label}</a>
@@ -48,7 +56,7 @@ export default function Navbar() {
             </div>
           </div>
           <div className="nav-item">
-            <span className="nav-label">About us ⌄</span>
+            <span className="nav-label">About us <Chevron /></span>
             <div className="dropdown">
               <a href="/team"><Icon name="users" size={18} /> Team</a>
               <a href="/case-studies"><Icon name="trophy" size={18} /> Case Studies</a>
