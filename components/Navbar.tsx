@@ -5,20 +5,21 @@ import Icon from '@/components/Icons';
 // Pathfinder-style nav: white bar, logo left, menu centre with hover dropdowns,
 // orange pill CTA right. Clean white line icons — no emojis.
 const services = [
-  { icon: 'target', href: '/services/amazon-ppc-management', label: 'Amazon PPC' },
-  { icon: 'video', href: '/services/sponsored-brand-video', label: 'Sponsored Brands & Video' },
+  { icon: 'target', href: '/services/amazon-ppc-management', label: 'Amazon PPC Management' },
   { icon: 'tv', href: '/services/amazon-dsp', label: 'Amazon DSP' },
+  { icon: 'search', href: '/services/google-ads-for-amazon', label: 'Google Ads for Amazon' },
   { icon: 'doc', href: '/services/listing-optimization', label: 'Listing Optimization' },
-  { icon: 'chart', href: '/services/a-plus-content', label: 'A+ Content' },
   { icon: 'store', href: '/services/storefront-design', label: 'Storefront Design' },
   { icon: 'folder', href: '/services/full-account-management', label: 'Full Account Management' },
-  { icon: 'audit', href: '/services/ad-account-audit', label: 'Free Account Audit' },
+  { icon: 'audit', href: '/services/ad-account-audit', label: 'A–Z Ad Account Audit' },
+  { icon: 'video', href: '/services/sponsored-brand-video', label: 'Sponsored Brand Video' },
 ];
 const resources = [
-  { icon: 'news', href: '/blog', label: 'All Guides' },
-  { icon: 'calc', href: '/#tools', label: 'ACoS Calculator' },
-  { icon: 'checklist', href: '/checklist', label: 'PPC Audit Guide (PDF)' },
+  { icon: 'news', href: '/blog', label: 'Blog' },
   { icon: 'mic', href: '/podcast', label: 'Podcast' },
+  { icon: 'checklist', href: '/checklist', label: 'PPC Checklist' },
+  { icon: 'chart', href: '/case-studies', label: 'Case Studies' },
+  { icon: 'calc', href: '/#tools', label: 'Free Calculators' },
 ];
 
 function Chevron() {
@@ -37,6 +38,7 @@ export default function Navbar() {
         <a className="logo" href="/" aria-label="StoreStride home">Store<span>Stride</span></a>
         <button className="nav-toggle" aria-label="Menu" onClick={() => setOpen(!open)}>☰</button>
         <nav className={`nav-links ${open ? 'nav-open' : ''}`} aria-label="Main navigation">
+          <a href="/" className="nav-active">Home</a>
           <div className="nav-item">
             <span className="nav-label">Services <Chevron /></span>
             <div className="dropdown">
@@ -46,17 +48,6 @@ export default function Navbar() {
             </div>
           </div>
           <div className="nav-item">
-            <span className="nav-label">Results <Chevron /></span>
-            <div className="dropdown">
-              <a href="/#reviews"><Icon name="award" size={18} /> Reviews</a>
-              <a href="/#portfolio"><Icon name="chart" size={18} /> Portfolio</a>
-              <a href="/case-studies"><Icon name="trophy" size={18} /> Case Studies</a>
-            </div>
-          </div>
-          <a href="/#process">Process</a>
-          <a href="/pricing">Pricing</a>
-          <a href="/team">About</a>
-          <div className="nav-item">
             <span className="nav-label">Resources <Chevron /></span>
             <div className="dropdown">
               {resources.map((s) => (
@@ -64,9 +55,16 @@ export default function Navbar() {
               ))}
             </div>
           </div>
-          <a href="/contact">Contact</a>
+          <div className="nav-item">
+            <span className="nav-label">About us <Chevron /></span>
+            <div className="dropdown">
+              <a href="/team"><Icon name="users" size={18} /> Team</a>
+              <a href="/case-studies"><Icon name="trophy" size={18} /> Case Studies</a>
+            </div>
+          </div>
+          <a href="/contact">Contact Us</a>
         </nav>
-        <a className="btn nav-cta" href="/contact"><Icon name="phone" size={17} /> Get My Free Audit</a>
+        <a className="btn nav-cta" href="/contact"><Icon name="phone" size={17} /> Book a Call</a>
       </div>
     </header>
   );
