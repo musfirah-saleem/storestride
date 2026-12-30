@@ -62,6 +62,7 @@ const jsonLd = {
 };
 
 import Navbar from '@/components/Navbar';
+import Effects from '@/components/Effects';
 import Icon from '@/components/Icons';
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>
       <body className={inter.className}>
+        <Effects />
         <Navbar />
         <main>{children}</main>
         <footer className="site">
