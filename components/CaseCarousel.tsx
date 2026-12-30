@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 // Pathfinder-style case carousel — tabs + prev/next, stat blocks per case.
 const cases = [
@@ -12,9 +12,17 @@ const cases = [
 
 export default function CaseCarousel() {
   const [i, setI] = useState(0);
+  const [paused, setPaused] = useState(false);
+  // Cases rotate on their own so the section never sits still;
+  // hovering or tapping pauses it, manual clicks restart the timer.
+  useEffect(() => {
+    if (paused) return;
+    const t = setTimeout(() => setI((v) => (v + 1) % cases.length), 4500);
+    return () => clearTimeout(t);
+  }, [i, paused]);
   const c = cases[i];
   return (
-    <div className="carousel">
+    <div className="carousel" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}>
       <div className="carousel-tabs" role="tablist" aria-label="Case studies">
         {cases.map((x, idx) => (
           <button key={x.brand} className={idx === i ? 'active' : ''} onClick={() => setI(idx)}>{x.brand}</button>
