@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Icon from '@/components/Icons';
+import Logo from '@/components/Logo';
 
 // Pathfinder-style nav: white bar, logo left, menu centre with hover dropdowns,
 // orange pill CTA right. Clean white line icons — no emojis.
@@ -35,7 +36,7 @@ export default function Navbar() {
   return (
     <header className="site">
       <div className="container nav">
-        <a className="logo" href="/" aria-label="StoreStride home">Store<span>Stride</span></a>
+        <a className="logo" href="/" aria-label="StoreStride home"><Logo /></a>
         <button className="nav-toggle" aria-label="Menu" onClick={() => setOpen(!open)}>☰</button>
         <nav className={`nav-links ${open ? 'nav-open' : ''}`} aria-label="Main navigation">
           <a href="/" className="nav-active">Home</a>
