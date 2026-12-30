@@ -64,6 +64,7 @@ const jsonLd = {
 import Navbar from '@/components/Navbar';
 import Effects from '@/components/Effects';
 import Icon from '@/components/Icons';
+import Logo from '@/components/Logo';
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -78,7 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site">
           <div className="container footer-grid">
             <div>
-              <h3>StoreStride</h3>
+              <a href="/" aria-label="StoreStride home"><Logo light /></a>
               <p>Full-funnel Amazon advertising agency helping brands scale revenue with data-driven PPC strategies and transparent, no-fluff reporting.</p>
               <p>★★★★★ 5.0 from 201 reviews on Fiverr</p>
               <p><a className="btn" href="/contact"><Icon name="phone" size={17} /> Book a Call</a></p>

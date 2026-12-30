@@ -405,3 +405,19 @@ footer.site a:hover{transform:translateX(5px)}
 ::-webkit-scrollbar{width:11px}
 ::-webkit-scrollbar-track{background:var(--bg-mint)}
 ::-webkit-scrollbar-thumb{background:linear-gradient(var(--orange),var(--navy));border-radius:8px}
+
+/* ===== Logo (30 Dec 2026): navy tile, S as a stride, orange arrow ===== */
+.logo{display:inline-flex;align-items:center}
+.logo-wrap{display:inline-flex;align-items:center;gap:11px}
+.logo-mark{flex:none;border-radius:13px;box-shadow:0 10px 24px rgba(0,77,109,.32),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .4s cubic-bezier(.34,1.56,.64,1),box-shadow .4s ease}
+.logo:hover .logo-mark,footer.site a:hover .logo-mark{transform:rotate(-7deg) scale(1.09);box-shadow:0 16px 34px rgba(243,149,45,.42)}
+.logo-s{stroke-dasharray:120;stroke-dashoffset:0}
+.logo:hover .logo-s{animation:logoDraw .9s ease both}
+@keyframes logoDraw{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+.logo-word{display:flex;flex-direction:column;line-height:1;font-size:1.42rem;font-weight:800;letter-spacing:-.035em;color:var(--navy-dark)}
+.logo-word .logo-stride{background:linear-gradient(90deg,var(--orange),#FFB85C,var(--orange));background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 3.4s linear infinite}
+.logo-word small{margin-top:4px;font-size:.58rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+.logo-light .logo-word{color:#fff}
+.logo-light .logo-word small{color:#9FC3D4}
+footer.site .logo-wrap{margin-bottom:14px}
+@media(max-width:860px){.logo-mark{width:38px;height:38px}.logo-word{font-size:1.28rem}}
