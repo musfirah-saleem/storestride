@@ -421,3 +421,16 @@ footer.site a:hover{transform:translateX(5px)}
 .logo-light .logo-word small{color:#9FC3D4}
 footer.site .logo-wrap{margin-bottom:14px}
 @media(max-width:860px){.logo-mark{width:38px;height:38px}.logo-word{font-size:1.28rem}}
+
+/* Logo alignment fix: mark beside the wordmark, tagline underneath,
+   Store in navy / Stride in orange (overrides the old .logo span rule) */
+.logo-wrap{display:inline-flex!important;flex-direction:row;align-items:center;gap:11px}
+.logo-word{display:block!important;color:var(--navy-dark)!important;white-space:nowrap;font-size:1.34rem}
+.logo-word small{display:block;margin-top:3px;font-size:.54rem;letter-spacing:.26em;color:var(--muted)!important}
+.logo-light .logo-word{color:#fff!important}
+.logo-light .logo-word small{color:#9FC3D4!important}
+.logo:hover .logo-word,.logo:hover .logo-stride,footer.site a:hover .logo-word{transform:none}
+footer.site a:hover{transform:none}
+footer.site a:not(:has(.logo-wrap)):hover{transform:translateX(5px)}
+.logo-mark{width:40px;height:40px}
+@media(max-width:1150px){.nav-links{gap:15px;font-size:.9rem}.nav-label{font-size:.9rem}}
