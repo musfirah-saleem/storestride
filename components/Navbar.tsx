@@ -14,13 +14,12 @@ const services = [
   { icon: 'folder', href: '/services/full-account-management', label: 'Full Account Management' },
   { icon: 'audit', href: '/services/ad-account-audit', label: 'A–Z Ad Account Audit' },
   { icon: 'video', href: '/services/sponsored-brand-video', label: 'Sponsored Brand Video' },
+  { icon: 'chart', href: '/services/a-plus-content', label: 'A+ Content' },
 ];
 const resources = [
-  { icon: 'news', href: '/blog', label: 'Blog' },
-  { icon: 'mic', href: '/podcast', label: 'Podcast' },
   { icon: 'checklist', href: '/checklist', label: 'PPC Checklist' },
   { icon: 'chart', href: '/case-studies', label: 'Case Studies' },
-  { icon: 'calc', href: '/#tools', label: 'Free Calculators' },
+  { icon: 'calc', href: '/#simulator', label: 'ACOS Simulator' },
 ];
 
 function Chevron() {
