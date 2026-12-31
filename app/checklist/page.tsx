@@ -22,7 +22,7 @@ export default function Checklist() {
           <span className="eyebrow">Free Resource</span>
           <h1>The Ultimate Amazon PPC Checklist</h1>
           <p className="lead">Everything to check before you scale — the same checklist we run on every client account, every week.</p>
-          <p><a className="btn btn-pulse" href="/contact">Get the Printable Copy →</a></p>
+          <p><a className="btn btn-pulse" href="/storestride-ppc-checklist.pdf" download>Download the Printable PDF →</a></p>
         </div>
       </section>
       <section className="section">
@@ -31,7 +31,7 @@ export default function Checklist() {
             {groups.map((g) => (
               <article className="card" key={g.title}>
                 <h3>{g.title}</h3>
-                <p>{g.items.map((i) => `☐ ${i}`).join('\n')}</p>
+                {g.items.map((i) => <p key={i} style={{ marginBottom: 8 }}>☐ {i}</p>)}
               </article>
             ))}
             <article className="card card-dark">
