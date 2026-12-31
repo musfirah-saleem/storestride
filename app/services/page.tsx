@@ -4,7 +4,7 @@ import Icon from '@/components/Icons';
 
 export const metadata: Metadata = {
   title: 'Amazon Services | StoreStride — PPC, DSP, Listings & Full Account Management',
-  description: 'All 8 StoreStride Amazon services: PPC management, DSP, Google Ads for Amazon, listing optimisation, storefront design, full account management, ad account audit and Brand Video.',
+  description: 'All 9 StoreStride Amazon services: PPC management, DSP, Google Ads for Amazon, listing optimisation, storefront design, full account management, ad account audit, Brand Video and A+ Content.',
   alternates: { canonical: '/services' },
 };
 
@@ -15,7 +15,7 @@ export default function Services() {
         <div className="container">
           <span className="eyebrow">Our Services</span>
           <h1>Amazon services we run for you</h1>
-          <p className="lead">Every service is managed by in-house specialists, supported by data from 50+ Amazon accounts. Pick one — or let us run the whole account.</p>
+          <p className="lead">Pick one service — or let the founders run the whole account. Amazon management from $400/month, month-to-month, no lock-in.</p>
         </div>
       </section>
       <section className="section">
