@@ -597,3 +597,10 @@ p,a,h1,h2,h3,td,th{overflow-wrap:break-word}
   .float-card{max-width:58vw}
   .logo-word small{display:none}
 }
+
+/* footer email must never clip; float card clears the hero caption on tablet */
+.footer-grid>*{min-width:0}
+footer.site a{overflow-wrap:anywhere}
+@media(max-width:1150px){
+  .fc-3{bottom:auto;top:148px}
+}
