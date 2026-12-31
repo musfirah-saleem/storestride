@@ -24,13 +24,13 @@ export default function Logo({ light = false }: { light?: boolean }) {
           {/* soft light in the top corner */}
           <circle cx="44" cy="2" r="20" fill="rgba(255,184,92,.28)" />
           {/* three rising steps — the stride, sales climbing */}
-          <rect x="9" y="38.5" width="7" height="4.6" rx="2.3" fill="#2BB3A3" opacity=".85" />
-          <rect x="19" y="35" width="7" height="4.6" rx="2.3" fill="#F3952D" opacity=".9" />
-          <rect x="29" y="31.5" width="7" height="4.6" rx="2.3" fill="#FFB85C" />
+          <rect x="7.5" y="39" width="8.5" height="5.6" rx="2.8" fill="#2BB3A3" opacity="1" />
+          <rect x="18" y="35.4" width="8.5" height="5.6" rx="2.8" fill="#F3952D" opacity="1" />
+          <rect x="28.5" y="31.8" width="8.5" height="5.6" rx="2.8" fill="#FFB85C" />
         </g>
         <rect x="1.5" y="1.5" width="45" height="45" rx="14" fill="none" stroke="rgba(255,255,255,.25)" strokeWidth="1.4" />
         {/* the S, leaning forward mid-stride */}
-        <g transform="translate(24 24) skewX(-7) translate(-24 -24)">
+        <g transform="translate(24 21) skewX(-7) translate(-24 -24)">
           <path
             className="logo-s"
             d="M33 14.6c-2.1-2.7-5.2-4.1-8.7-4.1-5.2 0-9 2.8-9 6.7 0 9.2 18.2 5.5 18.2 13 0 4-4 6.9-9.4 6.9-4 0-7.5-1.7-9.7-4.6"
