@@ -27,13 +27,13 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
   const serviceImg: Record<string, { src: string; alt: string }> = {
     'amazon-ppc-management': { src: '/images/analytics.jpg', alt: 'Advertising performance charts on a laptop' },
     'amazon-dsp': { src: '/images/warehouse.jpg', alt: 'Amazon warehouse shelves packed with products' },
-    'google-ads-for-amazon': { src: '/images/checkout.jpg', alt: 'Customers checking out online' },
+    'google-ads-for-amazon': { src: '/images/home.jpg', alt: 'Shoppers finding products at home through Google' },
     'listing-optimization': { src: '/images/meeting.jpg', alt: 'StoreStride specialists optimising a product listing' },
-    'storefront-design': { src: '/images/home.jpg', alt: 'A beautifully styled home storefront look' },
-    'full-account-management': { src: '/images/meeting.jpg', alt: 'StoreStride specialists planning a client account' },
-    'ad-account-audit': { src: '/images/analytics.jpg', alt: 'Deep dive into ad account data' },
-    'sponsored-brand-video': { src: '/images/hero-team.jpg', alt: 'The StoreStride team at work' },
-    'a-plus-content': { src: '/images/analytics.jpg', alt: 'A+ Content design and product-page performance' },
+    'storefront-design': { src: '/images/portfolio-wellness.webp', alt: 'Real Brand Store design work by StoreStride' },
+    'full-account-management': { src: '/images/hero-team.jpg', alt: 'The StoreStride team running a client account' },
+    'ad-account-audit': { src: '/images/checkout.jpg', alt: 'Checking where sales leak at checkout' },
+    'sponsored-brand-video': { src: '/images/meeting.jpg', alt: 'Planning a product video with the client' },
+    'a-plus-content': { src: '/images/portfolio-aplus.webp', alt: 'Real A+ Content design work by StoreStride' },
   };
   const img = serviceImg[s.slug] ?? { src: '/images/hero-team.jpg', alt: 'The StoreStride team at work' };
   return (
@@ -56,8 +56,8 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                 <p>{s.stats[0].label}</p>
               </div>
             </div>
-            <div className="float-card fc-1">★★★★★ Excellent<small>5.0 client rated</small></div>
-            <div className="float-card fc-2">✓ Amazon Ads Verified Partner</div>
+            <div className="float-card fc-1">★★★★★ Excellent<small>5.0 from 201 Fiverr reviews</small></div>
+            <div className="float-card fc-2">✓ UK-registered company<small>StoreStride Limited</small></div>
             <div className="float-card fc-3">{s.stats[1].metric} {s.stats[1].label}</div>
           </div>
         </div>
