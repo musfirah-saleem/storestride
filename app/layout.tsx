@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: '%s | StoreStride — Amazon PPC Agency UK',
   },
   description:
-    'StoreStride is a UK-based, senior-led Amazon PPC agency. Full-funnel Amazon advertising — Sponsored Products, DSP, Brand Video, listing optimisation and full account management. $10M+ ad spend managed, 50+ brands scaled.',
+    'StoreStride is a UK-based Amazon listing and PPC agency for private-label brands. $754,064 Papa Tools sales in four months, 5.0 from 201 Fiverr reviews. Free 30-minute audit — bring your ASIN.',
   keywords: [
     'Amazon PPC agency UK', 'Amazon advertising agency', 'Amazon PPC management',
     'Sponsored Products', 'Amazon DSP', 'Amazon listing optimisation',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website', locale: 'en_GB', url: SITE_URL, siteName: SITE_NAME,
     title: 'StoreStride | Amazon PPC Agency UK | Full-Funnel Amazon Advertising',
-    description: 'Data-driven Amazon PPC that scales brands. $10M+ ad spend managed, 50+ brands, 5.0★ client rated. Free account audit.',
+    description: 'Amazon listing and PPC that scales brands. $629,353 ad sales at $0.87 a click, 5.0 from 201 Fiverr reviews. Free 30-minute audit.',
     images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'StoreStride — Amazon PPC Agency UK' }],
   },
   twitter: {
@@ -86,13 +86,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
             <div>
               <h4>Services</h4>
-              <p><a href="/services/amazon-ppc-management">PPC Management</a><br /><a href="/services/listing-optimization">Listing Optimization</a><br /><a href="/services/storefront-design">Storefront Design</a><br /><a href="/services/amazon-dsp">DSP Management</a><br /><a href="/services/ad-account-audit">PPC Audit Service</a><br /><a href="/services/google-ads-for-amazon">Google Ads</a><br /><a href="/services/full-account-management">Full Account Management</a><br /><a href="/services/sponsored-brand-video">Brand Video</a></p>
+              <p><a href="/services/amazon-ppc-management">PPC Management</a><br /><a href="/services/listing-optimization">Listing Optimization</a><br /><a href="/services/storefront-design">Storefront Design</a><br /><a href="/services/amazon-dsp">DSP Management</a><br /><a href="/services/ad-account-audit">PPC Audit Service</a><br /><a href="/services/google-ads-for-amazon">Google Ads</a><br /><a href="/services/full-account-management">Full Account Management</a><br /><a href="/services/sponsored-brand-video">Brand Video</a><br /><a href="/services/a-plus-content">A+ Content</a></p>
             </div>
             <div>
               <h4>More Info</h4>
-              <p><a href="/team">About Us / Team</a><br /><a href="/podcast">Podcast</a><br /><a href="/contact">Contact</a><br /><a href="/case-studies">Case Studies</a></p>
+              <p><a href="/team">About Us / Team</a><br /><a href="/pricing">Pricing</a><br /><a href="/contact">Contact</a><br /><a href="/case-studies">Case Studies</a></p>
               <h4>Resources</h4>
-              <p><a href="/blog">Blog</a><br /><a href="/checklist">Ultimate PPC Checklist</a><br /><a href="/#tools">Free Calculators</a></p>
+              <p><a href="/checklist">Ultimate PPC Checklist</a><br /><a href="/#simulator">ACOS Profit Simulator</a><br /><a href="/services">All Services</a></p>
             </div>
             <div>
               <h4>Get In Touch</h4>

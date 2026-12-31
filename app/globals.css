@@ -434,3 +434,166 @@ footer.site a:hover{transform:none}
 footer.site a:not(:has(.logo-wrap)):hover{transform:translateX(5px)}
 .logo-mark{width:40px;height:40px}
 @media(max-width:1150px){.nav-links{gap:15px;font-size:.9rem}.nav-label{font-size:.9rem}}
+
+/* ===== Phone responsive fix (31 Dec 2026) ===== */
+html,body{max-width:100%;overflow-x:hidden}
+img,svg,video{max-width:100%}
+@media(max-width:860px){
+  .container{padding:0 18px}
+  .section{padding:52px 0}
+  h1{font-size:clamp(2rem,9vw,2.6rem)}
+  h2{font-size:clamp(1.55rem,6.5vw,2rem)}
+  .lead{font-size:1.02rem}
+  /* header: logo left, menu button right, nothing squeezed */
+  .nav{height:64px}
+  .logo-word{font-size:1.18rem}
+  .logo-word small{font-size:.48rem;letter-spacing:.2em}
+  .logo-mark{width:36px;height:36px}
+  .nav-toggle{font-size:1.7rem;padding:8px 4px;line-height:1}
+  .nav-open{top:64px;max-height:calc(100vh - 64px);overflow-y:auto;gap:6px}
+  .nav-open a,.nav-open .nav-label{padding:10px 4px;font-size:1.02rem}
+  .nav-open .dropdown a{padding:9px 10px}
+  /* hero stacks cleanly, buttons full width and tappable */
+  .hero-light{padding:44px 0 40px}
+  .hero-grid{gap:28px}
+  .hero-light .btn{display:flex;width:100%;margin:0 0 12px;padding:16px 20px;text-align:center}
+  .hero-stats{gap:16px;margin:20px 0 4px}
+  .stat b{font-size:1.45rem}
+  .stat span{font-size:.78rem}
+  .hero-visual{min-height:310px;margin-top:4px}
+  .hero-shape{inset:14px 0 0 16px}
+  .float-card{font-size:.74rem;padding:8px 11px;max-width:62%}
+  .fc-1{top:10px;left:10px}
+  .fc-2{top:70px;right:10px}
+  .fc-3{bottom:104px;left:10px}
+  .hero-photo-caption{padding:22px 14px 14px}
+  .hero-photo .big{font-size:1.55rem}
+  .hero-photo-caption p{font-size:.88rem;margin-bottom:2px}
+  /* cards, steps, forms */
+  .grid{gap:16px}
+  .card{padding:20px}
+  .img-card{height:180px}
+  .step{padding:20px}
+  .form,.survey-box{padding:20px}
+  .form input,.form select,.form textarea{font-size:16px;padding:13px 14px} /* 16px stops iPhone zoom */
+  .form .btn,.section .btn{max-width:100%}
+  /* carousel tabs swipe sideways instead of wrapping into a mess */
+  .carousel-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .carousel-tabs::-webkit-scrollbar{display:none}
+  .carousel-tabs button{flex:none;padding:9px 15px;font-size:.88rem}
+  .carousel-card{padding:20px!important}
+  .carousel-card .case-metric{font-size:2rem!important}
+  /* compare table scrolls inside its box, never pushes the page */
+  .compare{min-width:560px;font-size:.88rem}
+  .compare th,.compare td{padding:11px 12px}
+  /* faq + footer */
+  .faq details{padding:15px 16px}
+  .faq summary{padding-right:26px}
+  footer.site{padding:44px 0 24px}
+  .footer-grid{gap:22px}
+  .marquee-track span{margin:0 18px;font-size:.95rem}
+  #fx-top{right:16px;bottom:16px;width:46px;height:46px}
+  .eyebrow{font-size:.7rem;padding:6px 12px}
+}
+@media(max-width:400px){
+  .container{padding:0 15px}
+  .logo-word small{display:none}
+  .float-card{max-width:70%}
+  .fc-3{display:none}
+  .hero-visual{min-height:285px}
+  .stat b{font-size:1.3rem}
+}
+
+/* ===== Full-site fix (31 Dec 2026): phone responsive first.
+   Same UI, same navy + orange — layout only adapts to small screens. ===== */
+html,body{overflow-x:clip;max-width:100%}
+.grid>*,.hero-grid>*,.footer-grid>*{min-width:0}
+img,svg,video{max-width:100%}
+p,a,h1,h2,h3,td,th{overflow-wrap:break-word}
+
+/* Tablet: two-column cards, hamburger before the menu gets cramped */
+@media(max-width:1080px){
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;font-size:1.6rem;border-radius:12px}
+  .nav-toggle:active{background:var(--orange-light)}
+  .nav-cta{display:none}
+  .nav-links.nav-open{display:flex;top:70px;max-height:calc(100dvh - 70px);overflow-y:auto;padding:14px 20px 22px;gap:2px;z-index:70}
+  .nav-open>a,.nav-open .nav-label{display:flex;width:100%;padding:13px 6px;font-size:1.02rem;border-bottom:1px solid var(--line)}
+  .nav-open .nav-item{width:100%}
+  .nav-open .dropdown{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding:2px 0 10px 14px;min-width:0;background:transparent;backdrop-filter:none}
+  .nav-open .dropdown a{padding:11px 10px;font-size:.98rem}
+  .nav-open .chev{display:none}
+}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+/* Phone */
+@media(max-width:640px){
+  .container{padding:0 18px}
+  .section{padding:48px 0}
+  h1{font-size:2.05rem;line-height:1.14}
+  h2{font-size:1.58rem;line-height:1.2}
+  h3{font-size:1.08rem}
+  .lead{font-size:1.02rem}
+  .eyebrow{font-size:.66rem;letter-spacing:.1em;padding:6px 11px;max-width:100%}
+  .nav{height:64px}
+  .nav-links.nav-open{top:64px;max-height:calc(100dvh - 64px)}
+  .logo-mark{width:36px;height:36px}
+  .logo-word{font-size:1.16rem}
+  .logo-word small{font-size:.48rem;letter-spacing:.2em}
+  .hero-light{padding:38px 0 40px}
+  .hero-light h1{font-size:2.1rem}
+  .hero-grid{gap:24px}
+  .hero-visual{min-height:350px;margin-top:4px}
+  .hero-shape{inset:14px 0 0 18px}
+  .hero-photo-caption{padding:34px 14px 14px}
+  .hero-photo .big{font-size:1.42rem}
+  .hero-photo-caption p{font-size:.86rem;margin-bottom:2px}
+  .float-card{font-size:.72rem;padding:8px 10px;max-width:52vw;line-height:1.35}
+  .fc-1{top:8px;left:8px}
+  .fc-2{top:66px;right:8px}
+  .fc-3{bottom:104px;left:8px}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 4px}
+  .stat b{font-size:1.28rem}
+  .stat span{font-size:.72rem;line-height:1.35;display:block}
+  .btn{padding:14px 20px;font-size:.97rem;text-align:center}
+  .hero-light .btn,.section .btn{max-width:100%}
+  .fade-up .btn,.hero-grid .btn{margin-bottom:10px}
+  .marquee{padding:14px 0}
+  .marquee-track span{margin:0 16px;font-size:.92rem}
+  .grid,.grid-2,.grid-3,.grid-4,.steps{grid-template-columns:1fr;gap:14px}
+  .card,.step,.survey-box{padding:20px}
+  .img-card{height:175px}
+  .img-card-tall{height:210px}
+  .carousel-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .carousel-tabs::-webkit-scrollbar{display:none}
+  .carousel-tabs button{flex:none;padding:9px 14px;font-size:.88rem}
+  .carousel-card{padding:20px!important}
+  .carousel-card .case-metric{font-size:2rem!important}
+  .case-metric{font-size:1.7rem}
+  .compare{min-width:560px}
+  .compare th,.compare td{padding:11px 12px;font-size:.86rem}
+  .faq details{padding:16px}
+  .faq summary{padding-right:26px;line-height:1.4}
+  .form{padding:20px}
+  .form input,.form select,.form textarea{font-size:16px;min-height:50px;padding:13px 14px}
+  .form .btn{width:100%}
+  input[type="range"]{height:34px}
+  .footer-grid{grid-template-columns:1fr;gap:22px}
+  footer.site{padding:44px 0 24px}
+  footer.site a{padding:3px 0}
+  footer.site .btn{width:100%}
+  #fx-top{right:16px;bottom:16px;width:46px;height:46px}
+  .quote{font-size:1.02rem}
+}
+/* Very small phones */
+@media(max-width:380px){
+  .container{padding:0 14px}
+  h1,.hero-light h1{font-size:1.82rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .float-card{max-width:58vw}
+  .logo-word small{display:none}
+}
