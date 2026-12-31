@@ -2,7 +2,7 @@
 import { useEffect } from 'react';
 
 // All the lively bits: scroll reveals, card tilt, hero parallax,
-// a scroll progress bar and a soft glow that follows the mouse.
+// a scroll progress bar and a small pointer ring that follows the mouse.
 // Nothing here changes the layout or colours, it only adds motion.
 export default function Effects() {
   useEffect(() => {
@@ -111,21 +111,30 @@ export default function Effects() {
       });
     }
 
-    // Soft glow that follows the cursor, trailing behind it
-    const glow = document.getElementById('fx-glow');
-    if (glow) {
-      let tx = -400, ty = -400, gx = -400, gy = -400, raf = 0;
-      const onMove = (ev: MouseEvent) => { tx = ev.clientX; ty = ev.clientY; };
+    // Small pointer ring that follows the cursor (no blur, nothing
+    // covered up). It grows a little over links and buttons.
+    const pointer = document.getElementById('fx-pointer');
+    if (pointer && window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+      let tx = -100, ty = -100, px = -100, py = -100, raf = 0;
+      const onMove = (ev: MouseEvent) => {
+        tx = ev.clientX; ty = ev.clientY;
+        pointer.style.opacity = '1';
+        const t = ev.target as HTMLElement | null;
+        pointer.classList.toggle('fx-pointer-big', !!t?.closest('a,button,summary,input,select,textarea,label'));
+      };
+      const onLeave = () => { pointer.style.opacity = '0'; };
       const loop = () => {
-        gx += (tx - gx) * 0.08;
-        gy += (ty - gy) * 0.08;
-        glow.style.transform = `translate(${gx - 190}px, ${gy - 190}px)`;
+        px += (tx - px) * 0.35;
+        py += (ty - py) * 0.35;
+        pointer.style.transform = `translate(${px}px, ${py}px) translate(-50%,-50%)`;
         raf = requestAnimationFrame(loop);
       };
       window.addEventListener('mousemove', onMove, { passive: true });
+      document.documentElement.addEventListener('mouseleave', onLeave);
       raf = requestAnimationFrame(loop);
       cleanups.push(() => {
         window.removeEventListener('mousemove', onMove);
+        document.documentElement.removeEventListener('mouseleave', onLeave);
         cancelAnimationFrame(raf);
       });
     }
@@ -136,7 +145,7 @@ export default function Effects() {
   return (
     <>
       <div id="fx-progress" aria-hidden="true" />
-      <div id="fx-glow" aria-hidden="true" />
+      <div id="fx-pointer" aria-hidden="true" />
       <button id="fx-top" type="button" aria-label="Back to top">↑</button>
     </>
   );
