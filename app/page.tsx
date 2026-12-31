@@ -90,7 +90,7 @@ export default function Home() {
       </div>
 
       {/* Profit simulator — interactive: move the sliders, see your wasted spend */}
-      <section className="section section-soft reveal" id="simulator" aria-labelledby="simulator">
+      <section className="section section-navy sim-band reveal" id="simulator" aria-labelledby="simulator">
         <div className="container">
           <span className="eyebrow">Try It Yourself — 30 Seconds</span>
           <h2 id="simulator">See what better ACOS is worth to you</h2>
@@ -109,67 +109,83 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why partner */}
-      <section className="section section-soft reveal" aria-labelledby="partner">
-        <div className="container hero-grid">
+      {/* Why partner — editorial split, not a card */}
+      <section className="section reveal" aria-labelledby="partner">
+        <div className="container partner-split">
+          <div className="partner-photo">
+            <img src="/images/meeting.jpg" alt="StoreStride specialists reviewing a client's growth numbers together" />
+            <div className="partner-badge">★★★★★ 5.0<small>201 Fiverr reviews</small></div>
+          </div>
           <div>
             <span className="eyebrow">Why Partner With StoreStride?</span>
             <h2 id="partner">Choosing an agency partner is hard</h2>
-            <p className="lead">At StoreStride we put emphasis on clear, effective communication, transparency, accountability and trust. Combined with our expert knowledge of the field, it sets the stage for long-lasting, successful partnerships.</p>
-            <p><a className="btn" href="/contact"><Icon name="phone" size={17} /> Book a Call</a></p>
-          </div>
-          <div className="card">
-            <p className="quote">“A professional service so aligned with your revenue goals and communication style, you&apos;ll swear it&apos;s your own in-house team.”</p>
+            <p className="big-quote">“A professional service so aligned with your revenue goals and communication style, you&apos;ll swear it&apos;s your own in-house team.”</p>
             <p><b>Muhammad Moin</b>, Founder &amp; CEO, StoreStride</p>
-            <p>“Most Amazon sellers I speak to have the same story — they tried running ads themselves, burned through budget, maybe hired a big agency that assigned them a junior account manager and disappeared. That&apos;s exactly why I built StoreStride.”</p>
+            <p className="lead">“Most Amazon sellers I speak to have the same story — they tried running ads themselves, burned through budget, maybe hired a big agency that assigned them a junior account manager and disappeared. That&apos;s exactly why I built StoreStride.”</p>
+            <p><a className="btn" href="/contact"><Icon name="phone" size={17} /> Book a Call</a>{' '}<a className="btn btn-navy" href="/team">Meet the Founders</a></p>
           </div>
         </div>
       </section>
 
-      {/* Three ways to work with us — the engagement models top agencies show */}
+      {/* Three ways — pricing rows, price big on the right */}
       <section className="section section-soft reveal" aria-labelledby="ways">
         <div className="container">
           <span className="eyebrow">Three Ways To Work With Us</span>
           <h2 id="ways">Pick the level of help you actually need</h2>
-          <div className="grid grid-3" style={{ marginTop: 24 }}>
-            <article className="card"><h3>A+ Content — $350</h3><p>One product page, design and text included. Brand Story and comparison modules that answer buyer questions.</p><p><b>Best for:</b> listings getting clicks but not converting.</p><p><a href="/services/a-plus-content"><b>See A+ Content →</b></a></p></article>
-            <article className="card"><h3>Product Video — $300</h3><p>One video for your listing and Sponsored Brand Video ads — the auto-play format shoppers stop for in search results.</p><p><b>Best for:</b> products that need to be seen in action.</p><p><a href="/services/sponsored-brand-video"><b>See Brand Video →</b></a></p></article>
-            <article className="card card-dark"><h3>Amazon Management — from $400/month</h3><p>PPC, listings and one-page monthly reporting, month-to-month. Cancel by email before the next month and keep all the work and files.</p><p><b>Best for:</b> brands that want listing + ads fixed together, by the founders.</p><p><a className="btn" href="/pricing">See Pricing →</a></p></article>
+          <div className="price-rows">
+            <a className="price-row" href="/services/a-plus-content">
+              <span className="price-num">01</span>
+              <span className="price-main"><b>A+ Content</b><small>One product page, design and text included. Brand Story and comparison modules that answer buyer questions. Best for listings getting clicks but not converting.</small></span>
+              <span className="price-amt">$350<small>one page</small></span>
+              <span className="price-arrow">→</span>
+            </a>
+            <a className="price-row" href="/services/sponsored-brand-video">
+              <span className="price-num">02</span>
+              <span className="price-main"><b>Product Video</b><small>One video for your listing and Sponsored Brand Video ads — the auto-play format shoppers stop for. Best for products that need to be seen in action.</small></span>
+              <span className="price-amt">$300<small>one video</small></span>
+              <span className="price-arrow">→</span>
+            </a>
+            <a className="price-row price-row-hot" href="/pricing">
+              <span className="price-num">03</span>
+              <span className="price-main"><b>Amazon Management <em>Most popular</em></b><small>PPC, listings and one-page monthly reporting, month-to-month. Cancel by email and keep all the work and files. Best for brands that want listing + ads fixed together, by the founders.</small></span>
+              <span className="price-amt">$400<small>from / month</small></span>
+              <span className="price-arrow">→</span>
+            </a>
           </div>
           <p style={{ marginTop: 20 }}>Every plan starts with the free 30-minute audit — exact price agreed on the call, ad spend paid to Amazon separately, no lock-in.</p>
         </div>
       </section>
 
-      {/* Services cards */}
-      <section className="section section-soft reveal" aria-labelledby="services">
+      {/* Services — big interactive list, not cards */}
+      <section className="section reveal" aria-labelledby="services">
         <div className="container">
           <span className="eyebrow">Our Services</span>
           <h2 id="services">Explore the ways our experts can contribute to your growth</h2>
-          <p><a className="btn" href="/contact"><Icon name="phone" size={17} /> Book a Call</a></p>
-          <div className="grid grid-3" style={{ marginTop: 24 }}>
-            {homeServices.map((s) => (
-              <article className="card" key={s.slug}>
-                <div className="icon" aria-hidden="true"><Icon name={s.icon} size={28} /></div>
-                {s.note && <span className="tag tag-orange">{s.note}</span>}
-                <h3>{s.title}</h3><p>{s.text}</p>
-                <p><a href={`/services/${s.slug}`}><b>Learn More →</b></a></p>
-              </article>
+          <div className="service-list">
+            {homeServices.map((s, i) => (
+              <a className="service-row" key={s.slug} href={`/services/${s.slug}`}>
+                <span className="service-num">{String(i + 1).padStart(2, '0')}</span>
+                <span className="service-icon" aria-hidden="true"><Icon name={s.icon} size={26} /></span>
+                <span className="service-main"><b>{s.title}{s.note && <em>{s.note}</em>}</b><small>{s.text}</small></span>
+                <span className="service-arrow">→</span>
+              </a>
             ))}
           </div>
+          <p style={{ marginTop: 24 }}><a className="btn" href="/contact"><Icon name="phone" size={17} /> Book a Call</a></p>
         </div>
       </section>
 
-      {/* How does it work — 3 steps */}
+      {/* How does it work — timeline */}
       <section className="section section-soft reveal" aria-labelledby="process">
         <div className="container">
           <span className="eyebrow">How Does It Work? Simple!</span>
           <h2 id="process">From first call to first results — in 3 steps</h2>
-          <div className="steps" style={{ marginTop: 24 }}>
-            <article className="step"><h3>Understanding Now</h3><p>To grow your business we must understand your brand, vision and goals. We start with an intensive audit, looking for trouble spots and opportunities, then build a plan together.</p></article>
-            <article className="step"><h3>Build Foundations for Success</h3><p>With our plan in hand we create the building blocks — ramping up an existing account, starting fresh, or designing beautiful listings — and turn the plan into action.</p></article>
-            <article className="step"><h3>Assess, Grow and Scale</h3><p>Careful expansion next. We shoot for sales or health targets, use learned data to grow, and keep you in the conversation with regular updates and reports.</p></article>
+          <div className="timeline">
+            <article className="tl-step"><span className="tl-dot">1</span><h3>Understanding Now</h3><p>To grow your business we must understand your brand, vision and goals. We start with an intensive audit, looking for trouble spots and opportunities, then build a plan together.</p></article>
+            <article className="tl-step"><span className="tl-dot">2</span><h3>Build Foundations for Success</h3><p>With our plan in hand we create the building blocks — ramping up an existing account, starting fresh, or designing beautiful listings — and turn the plan into action.</p></article>
+            <article className="tl-step"><span className="tl-dot">3</span><h3>Assess, Grow and Scale</h3><p>Careful expansion next. We shoot for sales or health targets, use learned data to grow, and keep you in the conversation with regular updates and reports.</p></article>
           </div>
-          <p style={{ marginTop: 20 }}><b>Ready to dive in?</b> Schedule a call with one of our PPC specialists. <a className="btn" href="/contact">Book a Call →</a></p>
+          <p style={{ marginTop: 28 }}><b>Ready to dive in?</b> Schedule a call with one of our PPC specialists. <a className="btn" href="/contact">Book a Call →</a></p>
         </div>
       </section>
 
@@ -182,25 +198,29 @@ export default function Home() {
             <p className="lead">The top changes to watch out for in Amazon advertising — ad spend, ROAS and ACoS, explained in plain English.</p>
             <p><a className="btn btn-pulse" href="/checklist">Claim Your Copy →</a></p>
           </div>
-          <div className="card">
-            <h3>What&apos;s inside</h3>
-            <p>✓ 10 core formulas — ACoS, break-even, TACoS, ROAS, max CPC<br />✓ ACoS benchmarks for 15 Amazon categories<br />✓ 160+ action checkboxes across 10 audit sections<br />✓ The weekly KPI dashboard — 12 metrics that matter</p>
-          </div>
+          <ul className="tick-list">
+            <li><b>10 core formulas</b> — ACoS, break-even, TACoS, ROAS, max CPC</li>
+            <li><b>ACoS benchmarks</b> for 15 Amazon categories</li>
+            <li><b>160+ action checkboxes</b> across 10 audit sections</li>
+            <li><b>Weekly KPI dashboard</b> — the 12 metrics that matter</li>
+          </ul>
         </div>
       </section>
 
-      {/* Reviews */}
+      {/* Reviews — moving strip, pause on hover */}
       <section className="section section-soft reveal" aria-labelledby="reviews">
         <div className="container">
           <span className="eyebrow">Client Reviews</span>
           <h2 id="reviews">What our clients say</h2>
-          <div className="grid grid-3" style={{ marginTop: 24 }}>
-            {reviews.map((r) => (
-              <article className="card" key={r.name}>
-                <p className="case-metric" style={{ fontSize: '1.4rem' }}>{r.metric}</p>
+          <p className="lead">★★★★★ 5.0 from 201 reviews on Fiverr — real sellers, real accounts.</p>
+        </div>
+        <div className="review-strip" aria-label="Client reviews">
+          <div className="review-track">
+            {[...reviews, ...reviews].map((r, i) => (
+              <article className="review-item" key={`${r.name}-${i}`} aria-hidden={i >= reviews.length}>
                 <p className="stars" aria-label="5 out of 5 stars">{r.stars}</p>
                 <p className="quote">“{r.text}”</p>
-                <p><b>{r.name}</b><br />{r.meta}</p>
+                <p><b>{r.name}</b> · {r.meta}</p>
               </article>
             ))}
           </div>
